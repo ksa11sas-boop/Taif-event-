@@ -3,32 +3,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>فعالية الطائف 2026</title>
+    <title>فعالية لست وحدك - الطائف 2026</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), 
+                        url('https://images.unsplash.com/photo-1590059001928-f44826f48583?auto=format&fit=crop&q=80');
+            background-size: cover; background-position: center;
+        }
+        .step-number {
+            width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+            border-radius: 50%; background: #f97316; color: white; font-weight: bold;
+            position: absolute; top: -20px; right: 20px;
+        }
+    </style>
 </head>
-<body class="bg-gray-50 text-gray-900 font-sans">
+<body class="bg-slate-100 text-slate-800">
 
-    <header class="bg-blue-900 text-white py-12 text-center">
-        <h1 class="text-3xl font-bold">Saudi Region Meeting and Learning Day</h1>
-        <p class="mt-4 text-xl">الطائف - 4-5 يونيو 2026</p>
+    <header class="hero-gradient min-h-[80vh] flex flex-col items-center justify-center text-center text-white px-4 relative">
+        <div class="mb-8">
+            <img src="89080.jpg" alt="شعار الفعالية" class="w-32 md:w-48 mx-auto drop-shadow-2xl rounded-xl border-2 border-white/20">
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 tracking-tight">لست وحدك</h1>
+        <p class="text-xl md:text-2xl font-light max-w-2xl opacity-90 leading-relaxed mb-8">
+            اجتماع وتعلم منطقة السعودية - الطائف 2026
+        </p>
+        <div class="flex gap-4">
+            <a href="#register" class="bg-orange-500 hover:bg-orange-600 px-8 py-3 rounded-full font-bold transition-all shadow-lg hover:scale-105">سجل الآن</a>
+            <a href="#location" class="bg-white/20 hover:bg-white/30 px-8 py-3 rounded-full font-bold backdrop-blur-sm transition-all border border-white/30">الموقع</a>
+        </div>
     </header>
 
-    <main class="max-w-4xl mx-auto p-6">
-        <section class="bg-white rounded-lg shadow-md p-8 mt-[-40px]">
-            <h2 class="text-2xl font-bold mb-4 text-blue-800">عن الفعالية</h2>
-            <p class="leading-relaxed">نرحب بكم في يوم التعلم والاجتماع الإقليمي في مدينة الطائف، بفندق هوم لاند زمان.</p>
-            
-            <div class="mt-8 text-center">
-                <a href="#" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full transition">
-                    سجل الآن (قريباً)
+    <main class="max-w-4xl mx-auto px-4 -mt-20 pb-20 relative z-10 space-y-12">
+        
+        <div class="glass p-8 rounded-3xl shadow-2xl flex justify-around text-center border-t-4 border-orange-500">
+            <div><span id="days" class="text-4xl font-black text-blue-900 block">00</span><p class="text-sm text-slate-500 font-bold">يوم</p></div>
+            <div class="border-r border-slate-200"></div>
+            <div><span id="hours" class="text-4xl font-black text-blue-900 block">00</span><p class="text-sm text-slate-500 font-bold">ساعة</p></div>
+            <div class="border-r border-slate-200"></div>
+            <div><span id="minutes" class="text-4xl font-black text-blue-900 block">00</span><p class="text-sm text-slate-500 font-bold">دقيقة</p></div>
+        </div>
+
+        <section id="register" class="glass rounded-3xl shadow-xl overflow-hidden relative pt-6">
+            <div class="step-number shadow-lg">1</div>
+            <div class="p-4 text-center border-b border-slate-100">
+                <h2 class="text-2xl font-bold text-blue-900">تسجيل بياناتك</h2>
+                <p class="text-slate-500 text-sm italic">يرجى تعبئة كافة الخانات بدقة</p>
+            </div>
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfCKjhGgdd38mCKGAY_hun1G73_evsYP50WiqeAuiLqnhr7ag/viewform?embedded=true" 
+                    width="100%" height="950" frameborder="0">جاري التحميل...</iframe>
+        </section>
+
+        <section class="glass p-8 rounded-3xl shadow-xl relative">
+            <div class="step-number shadow-lg">2</div>
+            <h2 class="text-2xl font-bold mb-6 text-center text-blue-900 italic">تفاصيل السداد (المرحلة الأولى)</h2>
+            <div class="bg-blue-900 text-white p-8 rounded-2xl space-y-6 relative overflow-hidden">
+                <i class="fa-solid fa-building-columns absolute -bottom-4 -left-4 text-8xl opacity-10"></i>
+                <div class="flex justify-between border-b border-white/20 pb-4">
+                    <span>البنك:</span><span class="font-bold">مصرف الراجحي</span>
+                </div>
+                <div class="flex justify-between border-b border-white/20 pb-4">
+                    <span>اسم الحساب:</span><span class="font-bold">سعيد</span>
+                </div>
+                <div class="space-y-2">
+                    <span class="text-sm opacity-70 italic text-orange-300">رقم الآيبان IBAN:</span>
+                    <p class="font-mono text-lg bg-white/10 p-4 rounded-xl text-center select-all border border-white/20">
+                        SA2105000068206687559000
+                    </p>
+                </div>
+                <div class="text-center pt-4">
+                    <span class="text-slate-300">المبلغ المطلوب:</span>
+                    <h3 class="text-4xl font-black text-orange-400 mt-2">180 ريال</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="location" class="glass p-8 rounded-3xl shadow-xl text-center">
+            <h2 class="text-2xl font-bold mb-6 text-blue-900">موقع الفعالية</h2>
+            <p class="text-slate-600 mb-6 font-bold">فندق زمان هوم لاند - الطائف</p>
+            <div class="rounded-2xl overflow-hidden h-64 mb-6 shadow-inner border-4 border-white">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3714.4939247738245!2d40.4851249750409!3d21.409855580336214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e9894e6377e891%3A0x6d9539303c737373!2z2YHZhtiv2YIg2LLYp9mF2KfZhiDZh9mI2YUg2YTYp9mG2K8!5e0!3m2!1sar!2ssa!4v1713850000000!5m2!1sar!2ssa" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <a href="https://maps.app.goo.gl/35nE2m9JkH6fFk2z8" target="_blank" 
+               class="inline-flex items-center gap-2 text-blue-600 font-bold hover:underline transition-all">
+                <i class="fa-solid fa-map-location-dot text-2xl"></i>
+                افتح الموقع في خرائط جوجل
+            </a>
+        </section>
+
+        <section class="text-center space-y-6">
+            <div class="glass p-10 rounded-3xl shadow-2xl relative border-2 border-green-500">
+                <div class="step-number shadow-lg bg-green-500">3</div>
+                <h2 class="text-2xl font-bold mb-4 text-slate-800 font-bold">تأكيد الحجز وإرسال الإيصال</h2>
+                <p class="text-slate-500 mb-8 italic">يرجى إرسال صورة الإيصال إلى إبراهيم لإصدار دعوتك.</p>
+                <a href="https://wa.me/966501950666?text=السلام_عليكم،_تم_التسجيل_في_فعالية_الطائف_وهذا_إيصال_التحويل" 
+                   class="bg-green-500 hover:bg-green-600 text-white text-xl py-6 px-12 rounded-2xl font-black shadow-xl hover:scale-105 transition-all inline-flex items-center gap-4 w-full justify-center">
+                   <i class="fa-brands fa-whatsapp text-3xl"></i>
+                   أرسل الإيصال لإبراهيم
                 </a>
             </div>
         </section>
+
     </main>
 
-    <footer class="text-center py-8 text-gray-500 text-sm">
-        جميع الحقوق محفوظة - لجنة اقليم السعودية زمالة المدمنين المجهولين  2026
+    <footer class="text-center py-12 text-slate-400 text-sm">
+        <p>© 2026 لجنة الدعم والتطوير (FD) - إقليم السعودية</p>
     </footer>
 
+    <script>
+        const eventDate = new Date("June 4, 2026 09:00:00").getTime();
+        setInterval(() => {
+            const now = new Date().getTime();
+            const d = eventDate - now;
+            document.getElementById("days").innerText = Math.floor(d / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+            document.getElementById("hours").innerText = Math.floor((d % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = Math.floor((d % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+        }, 1000);
+    </script>
 </body>
 </html>
