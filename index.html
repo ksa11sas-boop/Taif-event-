@@ -26,7 +26,9 @@
 
     <header class="hero-gradient min-h-[70vh] flex flex-col items-center justify-center text-center text-white px-4 relative">
         <div class="mb-6">
-            <img src="IMG-20260422-WA0115.jpg" alt="شعار الفعالية" class="w-40 md:w-56 mx-auto drop-shadow-2xl rounded-2xl border-2 border-white/20">
+            <img src="IMG-20260422-WA0115.jpg" alt="شعار الفعالية" 
+                 onerror="this.src='https://via.placeholder.com/200?text=Logo+Error'"
+                 class="w-40 md:w-56 mx-auto drop-shadow-2xl rounded-2xl border-2 border-white/20">
         </div>
         <h1 class="text-4xl md:text-6xl font-extrabold mb-4">لست وحدك</h1>
         <p class="text-lg md:text-xl font-light max-w-xl opacity-90 leading-relaxed italic">
@@ -44,22 +46,17 @@
 
         <section id="register" class="glass rounded-3xl shadow-xl overflow-hidden relative pt-6">
             <div class="step-number shadow-lg">1</div>
-            <div class="p-4 text-center border-b border-slate-100">
-                <h2 class="text-xl font-bold text-blue-900">تسجيل البيانات الأساسية</h2>
-            </div>
             <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfCKjhGgdd38mCKGAY_hun1G73_evsYP50WiqeAuiLqnhr7ag/viewform?embedded=true" 
-                    width="100%" height="900" frameborder="0">جاري التحميل...</iframe>
+                    width="100%" height="950" frameborder="0">جاري التحميل...</iframe>
         </section>
 
         <section class="glass p-8 rounded-3xl shadow-xl relative">
             <div class="step-number shadow-lg">2</div>
             <h2 class="text-2xl font-bold mb-6 text-center text-blue-900">تفاصيل التحويل البنكي</h2>
-            
             <div class="mb-6 text-center bg-orange-50 p-6 rounded-2xl border border-orange-200">
                 <p class="text-slate-600 font-bold mb-1 italic text-sm">رسوم التسجيل الحالية:</p>
                 <p class="text-4xl font-black text-orange-500">180 ريال</p>
             </div>
-
             <div class="bg-blue-900 text-white p-6 rounded-2xl space-y-4 shadow-lg">
                 <div class="flex justify-between border-b border-white/10 pb-2">
                     <span>البنك:</span><span class="font-bold">مصرف الإنماء</span>
@@ -68,7 +65,7 @@
                     <span>اسم الحساب:</span><span class="font-bold">سعيد</span>
                 </div>
                 <div class="py-2">
-                    <p class="text-xs text-orange-300 mb-2 font-bold italic">رقم الآيبان IBAN (انسخ للتحويل):</p>
+                    <p class="text-xs text-orange-300 mb-2 font-bold italic text-center">رقم الآيبان IBAN:</p>
                     <p class="font-mono text-sm bg-white/10 p-4 rounded-lg text-center select-all border border-white/20">
                         SA2105000068206687559000
                     </p>
@@ -76,18 +73,48 @@
             </div>
         </section>
 
-        <section id="location" class="glass p-8 rounded-3xl shadow-xl text-center">
-            <h2 class="text-2xl font-bold mb-4 text-blue-900 font-bold">موقع الفعالية</h2>
-            <p class="text-slate-600 mb-4 font-bold">فندق زمان هوم لاند - الطائف</p>
-            <div class="rounded-2xl overflow-hidden h-64 mb-4 shadow-inner border-4 border-white">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14876.51659357065!2d40.523419!3d21.2267071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15e989441112674f%3A0xc07386000000000!2sZaman%20Homeland%20Hotel!5e0!3m2!1sar!2ssa!4v1700000000000" 
-                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <section class="text-center">
+            <div class="glass p-8 rounded-3xl shadow-2xl border-2 border-green-500 relative">
+                <div class="step-number shadow-lg bg-green-500">3</div>
+                <p class="text-slate-500 mb-6 font-bold italic text-lg">أرسل صورة الإيصال لإبراهيم لتأكيد الحجز.</p>
+                <a href="https://wa.me/966501950666?text=السلام_عليكم،_تم_التسجيل_في_فعالية_الطائف_وهذا_إيصال_التحويل" 
+                   class="bg-green-600 hover:bg-green-700 text-white text-lg py-5 px-10 rounded-2xl font-black shadow-lg transition-all inline-flex items-center gap-3 w-full justify-center">
+                   <i class="fa-brands fa-whatsapp text-2xl"></i> إرسال الإيصال لإبراهيم
+                </a>
             </div>
-            <a href="https://maps.app.goo.gl/uX3L3pWqG6S5B7p56" target="_blank" 
-               class="inline-flex items-center gap-2 text-blue-600 font-bold hover:underline">
-                <i class="fa-solid fa-map-location-dot"></i> فتح في خرائط جوجل
-            </a>
         </section>
 
-        <section class="text-center">
-            <div class="
+    </main>
+
+    <!-- أيقونة واتساب عائمة -->
+    <a href="https://wa.me/966501950666?text=السلام_عليكم،_عندي_استفسار_عن_فعالية_الطائف" 
+       target="_blank"
+       class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-xl p-4 transition-all duration-300 hover:scale-110 flex items-center justify-center w-16 h-16"
+       title="تواصل واتساب">
+        <i class="fa-brands fa-whatsapp text-4xl"></i>
+    </a>
+
+    <script>
+        function updateTimer() {
+            const eventDate = new Date("2026-06-04T09:00:00+03:00").getTime(); // تم ضبط التوقيت المحلي
+            const now = new Date().getTime();
+            const d = eventDate - now;
+
+            if (d > 0) {
+                document.getElementById("days").innerText = Math.floor(d / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+                document.getElementById("hours").innerText = Math.floor((d % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+                document.getElementById("minutes").innerText = Math.floor((d % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+            } else {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+            }
+        }
+        
+        window.onload = function() {
+            updateTimer();
+            setInterval(updateTimer, 1000);
+        };
+    </script>
+</body>
+</html>
